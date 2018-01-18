@@ -1,3 +1,5 @@
+Use master branch for ACl and Jwt for API authentication . 
+Migration file is in Database folder in both branch . ![]
 
 ***
 
@@ -10,4 +12,4 @@ ACL : The authentication that Laravel provides out-of-the-box makes it simple to
 
 
 
-JWT : Use in API![](file:///Users/amiya.bhatta/Desktop/Screen%20Shot%202018-01-18%20at%201.12.54%20PM.png)
+JWT : Use in API Authentication . 
